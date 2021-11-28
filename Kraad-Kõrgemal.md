@@ -1,7 +1,7 @@
 ![Logo](https://www.linkpicture.com/q/Kuvatommis-2021-11-28-220246.png)
 ***
 ## Eesmärk
-Oled ka mõelnud vahel, et ei oska matemaatikat? Keemiat? Filosoofiat? Või just tunned end mingis aines pädevalt ja tahaksid veidikise 
+Oled mõelnud vahel, et ei oska matemaatikat? Keemiat? Filosoofiat? Või just tunned end mingis aines pädevalt ja tahaksid veidikise 
 lisaraha eest oma teadmisi ka teistele edasi anda?
 Ära muretse, meil on lahendus - Kraad Kõrgemale! 
 Kraad Kõrgemale on kolme tudengi projekt, ette anda platvorm just teile. Lõime veebilehe, kus saavad tulla nii eraõpetajad kui ka õpilased,
