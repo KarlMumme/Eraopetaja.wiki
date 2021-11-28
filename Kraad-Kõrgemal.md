@@ -14,3 +14,5 @@ sinuga peatselt ühendust.
 Kui kedagi huvitab, milline näeb välja meie lehe kood, siis saate sea näha avalikult ning soovi korral võtta inspiratsiooni endagi koodile.
 
 ***
+Kraad Kõrgemale koduleht on avatud kõigile, kes tunnevad, et tahaks panustada haridussüsteemi või õppida midagi uut ja huvitavat! 
+Link kodulehele: https://kodu.ut.ee/~karlmumm/
