@@ -1,3 +1,5 @@
+
+***
 Oled ka mõelnud vahel, et ei oska matemaatikat? Keemiat? Filosoofiat? Või just tunned end mingis aines pädevalt ja tahaksid veidikise 
 lisaraha eest oma teadmisi ka teistele edasi anda?
 Ära muretse, meil on lahendus - Kraad Kõrgemale! 
@@ -11,3 +13,5 @@ sinuga peatselt ühendust.
 Kui kedagi huvitab, milline näeb välja meie lehe kood, siis saate sea näha avalikult ning soovi korral võtta inspiratsiooni endagi koodile.
 
 
+
+***
