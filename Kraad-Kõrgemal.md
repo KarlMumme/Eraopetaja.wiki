@@ -1,5 +1,3 @@
-#Kraad Kõrgemal
-
 Oled ka mõelnud vahel, et ei oska matemaatikat? Keemiat? Filosoofiat? Või just tunned end mingis aines pädevalt ja tahaksid veidikise 
 lisaraha eest oma teadmisi ka teistele edasi anda?
 Ära muretse, meil on lahendus - Kraad Kõrgemale! 
