@@ -1,4 +1,4 @@
-![logo](https://www.linkpicture.com/view.php?img=LPic61a3e216a23bc1644787216)
+![Logo](https://www.linkpicture.com/q/Kuvatommis-2021-11-28-220246.png)
 ***
 ## Eesmärk
 Oled ka mõelnud vahel, et ei oska matemaatikat? Keemiat? Filosoofiat? Või just tunned end mingis aines pädevalt ja tahaksid veidikise 
