@@ -1,5 +1,6 @@
-![Logo](https://ibb.co/RvwPnW0)
+![logo](https://www.linkpicture.com/view.php?img=LPic61a3e216a23bc1644787216)
 ***
+## Eesmärk
 Oled ka mõelnud vahel, et ei oska matemaatikat? Keemiat? Filosoofiat? Või just tunned end mingis aines pädevalt ja tahaksid veidikise 
 lisaraha eest oma teadmisi ka teistele edasi anda?
 Ära muretse, meil on lahendus - Kraad Kõrgemale! 
@@ -11,7 +12,5 @@ tulla oleme koostanud äärmiselt lihtsa protsessi, kuidas meiega liituda. Tuleb
 sinuga peatselt ühendust. 
 
 Kui kedagi huvitab, milline näeb välja meie lehe kood, siis saate sea näha avalikult ning soovi korral võtta inspiratsiooni endagi koodile.
-
-
 
 ***
