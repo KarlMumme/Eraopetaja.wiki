@@ -16,7 +16,7 @@ Kui kedagi huvitab, milline näeb välja meie lehe kood, siis saate sea näha av
 ***
 Meie pisike tiim koosneb kolmest liikmest: Caroline Lehes, Triinu-Liis Torri ja Karl Mumme.
 Lehe üldine ülesehituse, stiil ja kujundus - Triinu-Liis.
-Tule õpetajaks ja idee autor - Caroline.
+Tule õpetajaks ning idee autor- Caroline.
 Lehtede tekst/bullet-pointid, Registreerimine, loengud, login ja errorite parandamine - Karl.
 
 ***
