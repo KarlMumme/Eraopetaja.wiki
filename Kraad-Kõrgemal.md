@@ -19,5 +19,8 @@ Lehe üldine ülesehituse, stiil ja kujundus - Triinu-Liis.
 Tule õpetajaks ja idee autor - Caroline.
 Lehtede tekst/bullet-pointid, Registreerimine, loengud, login ja errorite parandamine - Karl.
 
+***
+
+
 Kraad Kõrgemale koduleht on avatud kõigile, kes tunnevad, et tahaks panustada haridussüsteemi või õppida midagi uut ja huvitavat! 
 Link kodulehele: https://kodu.ut.ee/~karlmumm/
